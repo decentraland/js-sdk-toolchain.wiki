@@ -1,0 +1,17 @@
+SDK Helpers are implemented for some components or some component usages so that creator's scene code has less boilerplate and their code gets easier to maintain and to implement.
+
+There are 2 type of helpers that are normally implemented:
+- **Component Definition Extended**: useful to avoid boilerplate when configuring the component properties from the scene code. e.g.: [`Material`](https://docs.decentraland.org/creator/development-guide/sdk7/materials/#add-a-material), [`MeshRenderer`](https://docs.decentraland.org/creator/development-guide/sdk7/shape-components/#primitive-shapes)...
+- **Helper systems**: useful to have systems running in the background without forcing creators to manually instantiate very common systems. e.g.: [`raycastSystem`](https://docs.decentraland.org/creator/development-guide/sdk7/raycasting/#create-a-ray), [`pointerEventsSystem`](https://docs.decentraland.org/creator/development-guide/sdk7/register-callback/#pointer-down), [`videoEventsSystem`](https://docs.decentraland.org/creator/development-guide/sdk7/video-playing/#video-events)...
+
+## Component Helpers
+
+Create a dedicated component helper file at `packages/@dcl/ecs/src/components/extended`
+
+Add the export of the `LwwComponentGetter` of the extended definition at `packages/@dcl/ecs/src/components/index.ts`
+
+Defining the definition extended type at `packages/@dcl/ecs/src/components/types.ts` may also be needed.
+
+## System Helpers
+
+Create a dedicated system helper file at `packages/@dcl/ecs/src/systems`
