@@ -4,6 +4,8 @@ There are 2 type of helpers that are normally implemented:
 - **Component Definition Extended**: useful to avoid boilerplate when configuring the component properties from the scene code. e.g.: [`Material`](https://docs.decentraland.org/creator/development-guide/sdk7/materials/#add-a-material), [`MeshRenderer`](https://docs.decentraland.org/creator/development-guide/sdk7/shape-components/#primitive-shapes)...
 - **Helper systems**: useful to have systems running in the background without forcing creators to manually instantiate very common systems. e.g.: [`raycastSystem`](https://docs.decentraland.org/creator/development-guide/sdk7/raycasting/#create-a-ray), [`pointerEventsSystem`](https://docs.decentraland.org/creator/development-guide/sdk7/register-callback/#pointer-down), [`videoEventsSystem`](https://docs.decentraland.org/creator/development-guide/sdk7/video-playing/#video-events)...
 
+Check those existent helpers as reference.
+
 ## Component Helpers
 
 Create a dedicated component helper file at `packages/@dcl/ecs/src/components/extended`
