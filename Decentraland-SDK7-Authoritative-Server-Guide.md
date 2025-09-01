@@ -11,7 +11,6 @@ In multiplayer games, **trust is a problem**. Without an authoritative server:
 
 With an authoritative server:
 - ✅ Server validates all actions
-- ✅ Cheating becomes impossible
 - ✅ Consistent game state for everyone
 - ✅ Fair gameplay
 
