@@ -38,6 +38,9 @@ npx @dcl/hammurabi-server
 ```
 This starts your scene running in the background as a headless simulation. The server is not just a traditional server - it's actually your entire scene code running without rendering, acting as the authoritative source of truth.
 
+*Note: This connects to your scene on the default port 8000. If your scene runs on a different port, use `--realm=localhost:PORT`*
+
+
 ### Step 3: Run Your Scene
 In another terminal:
 ```bash
