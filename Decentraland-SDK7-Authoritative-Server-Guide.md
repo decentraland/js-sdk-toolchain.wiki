@@ -438,3 +438,29 @@ const GameTimer = engine.defineComponent('GameTimer', {
 **Key rule:** Group by update frequency - separate fast-changing from slow-changing data.
 ---
 *Remember: Never trust the client. Always validate on the server.*
+
+## Testing & Development
+
+### Client for Testing
+To properly test authoritative servers, you have two options:
+- **Download specific build:** Use the pre-built client from https://github.com/decentraland/unity-explorer/pull/4857
+- **Run Unity locally:** Clone that branch and run Unity locally
+
+### Hammurabi Server Configuration
+When running `npx @dcl/hammurabi-server`, specify your scene's port:
+```bash
+# If scene runs on port 8080
+npx @dcl/hammurabi-server --realm=localhost:8080
+
+# Default is localhost:8000 (no param needed if scene runs on 8000)
+npx @dcl/hammurabi-server
+```
+
+### Current Limitation
+⚠️ `npx @dcl/hammurabi-server` currently fails due to gatekeeper authentication issues.
+
+**Temporary solutions:**
+- Wait for fix: https://github.com/decentraland/comms-gatekeeper/pull/107
+- Run gatekeeper locally: Clone the PR branch above and contact the team for environment variables
+
+---
