@@ -28,9 +28,9 @@ Players (Clients)          Authoritative Server
 
 ### Step 1: Install SDK
 ```bash
-npm install @dcl/sdk
-(For now use [THIS @dcl/sdk](https://github.com/decentraland/js-sdk-toolchain/pull/1168#issuecomment-3111841718) package version )
+npm install @dcl/sdk@see-link-below
 ```
+[@dcl/sdk@authorative-link](https://github.com/decentraland/js-sdk-toolchain/pull/1168#issuecomment-3111841718)
 
 ### Step 2: Start the Server
 In a terminal, run:
