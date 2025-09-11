@@ -17,3 +17,7 @@ Defining the definition extended type at `packages/@dcl/ecs/src/components/types
 ## System Helpers
 
 Create a dedicated system helper file at `packages/@dcl/ecs/src/systems`
+
+Then initialize the helper system at `packages/@dcl/ecs/src/runtime/initialization/index.ts`
+
+A specific test for the system may need to be created at `test/ecs/events/videoEventsSystem.spec.ts` or other pertinent location if it's not related to events
