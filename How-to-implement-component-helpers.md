@@ -12,7 +12,9 @@ Create a dedicated component helper file at `packages/@dcl/ecs/src/components/ex
 
 Add the export of the `LwwComponentGetter` of the extended definition at `packages/@dcl/ecs/src/components/index.ts`
 
-Defining the definition extended type at `packages/@dcl/ecs/src/components/types.ts` may also be needed.
+Reference the definition extended type at `packages/@dcl/ecs/src/components/types.ts`
+
+Export extended definition of the component at `packages/@dcl/ecs/src/index.ts`
 
 ## System Helpers
 
