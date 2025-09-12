@@ -20,4 +20,6 @@ Create a dedicated system helper file at `packages/@dcl/ecs/src/systems`
 
 Then initialize the helper system at `packages/@dcl/ecs/src/runtime/initialization/index.ts`
 
+Add the re-export of your helper system file at `packages/@dcl/ecs/src/index.ts` like all the other helper systems in there
+
 A specific test for the system may need to be created at `test/ecs/events/videoEventsSystem.spec.ts` or other pertinent location if it's not related to events
