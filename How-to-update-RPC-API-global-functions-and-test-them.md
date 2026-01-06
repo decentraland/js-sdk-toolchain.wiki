@@ -6,4 +6,4 @@ When modifying (or adding) a restricted action or any other of the RPC API funct
 
 After that change is done, by just updating the protocol package in js-sdk-toolchain the change will be exposed to creators.
 
-Something to keep in mind is that many of those RPC API functions belong to the `js-runtime` package realm, so in order to be able to test the change properly from a js-sdk-toolchain PR package, you will have to install both the sdk AND the js-runtime package from your sdk PR into your test scene. Those 2 packages are exposed and updated in the CI message in your PR, example: https://github.com/decentraland/js-sdk-toolchain/pull/1271#issuecomment-3715673117
+Something to keep in mind is that many of those RPC API functions belong to the `js-runtime` package realm, so in order to be able to test the change properly from an js-sdk-toolchain test PR, you will have to install both the sdk AND the js-runtime package from your sdk PR into your test scene. Those 2 packages are exposed and updated in the CI message in your PR, example: https://github.com/decentraland/js-sdk-toolchain/pull/1271#issuecomment-3715673117
