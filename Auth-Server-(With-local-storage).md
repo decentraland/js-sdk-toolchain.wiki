@@ -16,6 +16,9 @@ A simple guide to building multiplayer scenes with server-side logic, persistent
 
 ### 1. Enable Server Features
 
+Install the SDK Package: 
+`npm install "https://sdk-team-cdn.decentraland.org/@dcl/js-sdk-toolchain/branch/feat/authorative-server/dcl-sdk-7.20.1-21925407654.commit-3a8603e.tgz"` 
+
 Add the following to your `scene.json`:
 
 ```json
