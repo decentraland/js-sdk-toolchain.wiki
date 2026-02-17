@@ -17,7 +17,7 @@ A simple guide to building multiplayer scenes with server-side logic, persistent
 ### 1. Enable Server Features
 
 Install the SDK Package: 
-`npm install "@dcl/sdk@auth-server"` 
+`npm install @dcl/sdk@auth-server` 
 
 Add the following to your `scene.json`:
 
