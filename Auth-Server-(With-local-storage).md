@@ -19,7 +19,7 @@ A simple guide to building multiplayer scenes with server-side logic, persistent
 Install the SDK Package: 
 `npm install @dcl/sdk@auth-server` 
 
-Add the following to your `scene.json`:
+Add your world to your `scene.json`:
 
 ```json
 {
@@ -29,8 +29,6 @@ Add the following to your `scene.json`:
     "parcels": ["0,0"]
   },
   "requiredPermissions": [],
-  "authoritativeMultiplayer": true,
-  "multiplayerId": "myWorld",
   "worldConfiguration": {
     "name": "myWorld.dcl.eth"
   }
