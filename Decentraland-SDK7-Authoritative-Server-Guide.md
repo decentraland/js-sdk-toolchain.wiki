@@ -27,26 +27,26 @@ Players (Clients)          Authoritative Server
 ## Quick Start
 
 ### Step 1: Install SDK
+Install these specific versions of the SDK libraries in your scene:
+
 ```bash
-npm install @dcl/sdk@see-link-below
+npm i @dcl/sdk@auth-server
+npm i @dcl/js-runtime@auth-server
 ```
-[@dcl/sdk@authorative-link](https://github.com/decentraland/js-sdk-toolchain/pull/1168#issuecomment-3111841718)
-
-### Step 2: Start the Server
-In a terminal, run:
-```bash
-npx @dcl/hammurabi-server
-```
-This starts your scene running in the background as a headless simulation. The server is not just a traditional server - it's actually your entire scene code running without rendering, acting as the authoritative source of truth.
-
-*Note: This connects to your scene on the default port 8000. If your scene runs on a different port, use `--realm=localhost:PORT`*
 
 
-### Step 3: Run Your Scene
-In another terminal:
+### Step 2: Run Your Scene
+
+Start the scene by clicking the **Preview** button on the Creator Hub or running the following in your terminal:
+
 ```bash
 npm run start
 ```
+
+Besides starting your scene normally in the Unity explorer, this starts your scene running in the background as a headless simulation. The server is not just a traditional server - it's actually your entire scene code running without rendering, acting as the authoritative source of truth.
+
+*Note: This connects to your scene on the default port 8000. If your scene runs on a different port, use `--realm=localhost:PORT`*
+
 
 ## Core Concepts
 
