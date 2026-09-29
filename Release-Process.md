@@ -10,7 +10,3 @@
 4. Click on "Publish Release"
 
 It will take some minutes until the new `@dcl/sdk@latest` package is released, you can monitor https://www.npmjs.com/package/@dcl/sdk?activeTab=versions and see when the `latest` tag commit points to the latest commit in `main`.
-
-## Releasing `@dcl/sdk@experimental` (`experimental` branch)
-
-Every time a new commit is merged into `experimental`, the CI will automatically release a new version of the `@dcl/sdk@experimental` package, you can monitor https://www.npmjs.com/package/@dcl/sdk?activeTab=versions and see when the `experimental` tag commit points to the latest commit in `experimental`.
